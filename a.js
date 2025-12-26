@@ -14,6 +14,9 @@
             alert("please enter the 10 digits only");
             return false;
         }
-
-        return true;
+          window.location.href = "login.html";
+        return false;
     }
+
+    
+
