@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="Register.css">
+    <title>Registartion Page...</title>
+</head>
+<body>
+    <h1>Registration Page</h1>
+    <form onsubmit="event.preventDefault(); validateform();">
+
+       
+<div>
+    <div>
+    <label>UserName:</label>
+    <input type="text"  id="username" placeholder="Enter the Name" required>
+    </div>
+    <br>
+    <div>
+    <label>Password:</label>
+    <input type="password" id="password" placeholder="Enter the password" required>
+    </div>
+    <br>
+    <div>
+    <label for="gmail">Gmail:</label>
+    <input type="text" id="gmail" placeholder="enter the mail" required>
+    </div>
+    <br>
+    <label for="mob_numb">MobileNumber:</label>
+    <input type="text"  id="mob_numb"placeholder="enter the phone number" required><br><br>
+    <div>
+        <label>Date oF Berth</label>
+        <input type="date" required>
+    </div>
+    <br>
+    <div>
+    <input type="submit" value="Register">
+    </div>
+</div>
+    </form>
+  <script src="a.js"></script>
+</body>
+</html>
